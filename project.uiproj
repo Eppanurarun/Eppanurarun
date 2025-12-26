@@ -1,0 +1,6 @@
+{
+  "Name": "Excel_Activity1",
+  "ProjectType": "Process",
+  "Description": "Get the sheetnames of the Excel",
+  "MainFile": "Main.xaml"
+}
